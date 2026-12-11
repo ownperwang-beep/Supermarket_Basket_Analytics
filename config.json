@@ -1,0 +1,28 @@
+
+{
+  "application": {
+    "name": "Supermarket Basket Analytics",
+    "version": "1.0.0",
+    "debug": false
+  },
+  "database": {
+    "path": "database/supermarket.db",
+    "schema_path": "database/schema.sql",
+    "demo_path": "outputs/demo_supermarket.db"
+  },
+  "analytics": {
+    "top_items_limit": 10,
+    "top_members_limit": 10,
+    "graph_top_k": 10,
+    "graph_max_top_k": 15
+  },
+  "interface": {
+    "max_display_records": 200,
+    "page_title": "Supermarket Basket Analytics"
+  },
+  "logging": {
+    "enabled": true,
+    "level": "INFO",
+    "file": "outputs/logs/application.log"
+  }
+}

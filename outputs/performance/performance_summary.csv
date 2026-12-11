@@ -1,0 +1,7 @@
+Operation,Runs,Mean (ms),Std Dev (ms),Min (ms),Max (ms)
+SQLite Query,10,0.9213,0.0211,0.9049,0.9817
+Basket Analytics,10,27.4788,0.4814,26.9695,28.6968
+Graph Construction,10,67.4573,10.1227,60.7819,88.065
+BFS Traversal,10,1.1462,0.011,1.1338,1.1745
+DFS Traversal,10,1.8012,0.3296,1.4663,2.1864
+Related-item Ranking,10,0.0675,0.0216,0.0524,0.1088

@@ -1,0 +1,6 @@
+pandas
+streamlit
+networkx
+matplotlib
+openpyxl
+pytest

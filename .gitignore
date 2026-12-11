@@ -1,0 +1,38 @@
+
+# Python virtual environment
+.venv/
+venv/
+
+# PyCharm settings
+.idea/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Pytest cache
+.pytest_cache/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Application logs
+outputs/logs/
+*.log
+
+# Temporary database files
+*.db-journal
+*.db-wal
+*.db-shm
+*.tmp.db
+
+# Local demo database
+outputs/demo_supermarket.db
+
+# Temporary files
+*.tmp
+*.bak
